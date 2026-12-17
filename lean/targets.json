@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-144914-E1E8-InfinitelyManyPrimitiveEqualAbundancyPairs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "27ce3c567f1c7c34c68cac8add8396374b604f8586fcd6e8806863ae895385e4",
+      "source": {
+        "revision": "7e8f5f0cb5cbb8047cf89a62c22140b84b349709",
+        "path": "README.md",
+        "sha256": "448204ad0215b118e95d36bb863b4f3af718f293018234294e9e3c8fbc21debd",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 172 (PDF p. 2), first sentence. See printed p. 171 (PDF p. 1), equation (1) for the ratio equality and equation (2) with its following prose for the definition of primitive.",
+        "prior_credit": "Paul Erdős stated the infinitude conjecture and defined primitive solutions by comparing the exponents of primes common to the two entries."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $\\sigma(n)$ be the sum of its positive divisors. For a prime $p$, let $v_p(n)$ be the exponent of $p$ in the prime factorization of $n$.\n\nErdős conjectured that there are infinitely many pairs $(a,b)$ of positive integers with $a<b$ such that\n$$\n\\sigma(a)b=\\sigma(b)a\n$$\nand $v_p(a)\\ne v_p(b)$ for every prime $p$ dividing both $a$ and $b$. A solution with this exponent property is called primitive.",
+          "title": "Infinitely many primitive pairs with equal abundancy ratios",
+          "value": "The proposition fixes the infinitude of equal-abundancy pairs after excluding exactly those pairs that have a common prime with the same exponent in both entries."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $\\sigma(n)$ 为 $n$ 的所有正约数之和。对素数 $p$，令 $v_p(n)$ 为 $p$ 在 $n$ 的素因数分解中的指数。\n\n埃尔德什猜想存在无穷多组正整数对 $(a,b)$，其中 $a<b$，满足\n$$\n\\sigma(a)b=\\sigma(b)a\n$$\n并且对每个同时整除 $a$ 和 $b$ 的素数 $p$，都有 $v_p(a)\\ne v_p(b)$。具有这一指数性质的解称为原始解。",
+          "title": "丰度比相同的原始正整数对有无穷多组",
+          "value": "该命题明确刻画丰度比相同的正整数对在加上原始性条件后是否仍有无穷多组。原始性逐一比较两个数的共同素因子的指数。"
+        }
+      }
+    }
+  }
 }
